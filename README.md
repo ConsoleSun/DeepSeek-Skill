@@ -38,8 +38,8 @@ claude-local-vision/
 cd your-project
 
 # 2. 克隆本仓库并运行安装
-git clone https://github.com/<your-account>/claude-local-vision
-cd claude-local-vision
+git clone https://github.com/ConsoleSun/DeepSeek-Skill.git
+cd DeepSeek-Skill
 bash install.sh
 ```
 
@@ -75,7 +75,7 @@ bash install.sh
 ## 卸载
 
 ```bash
-cd your-project && bash claude-local-vision/uninstall.sh
+cd your-project && bash DeepSeek-Skill/uninstall.sh
 ```
 
 ## License
