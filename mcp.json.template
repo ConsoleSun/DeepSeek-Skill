@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "vision": {
+      "command": "PYTHON_BIN",
+      "args": ["SERVER_DIR/vision_server.py"],
+      "env": {
+        "OLLAMA_URL": "http://localhost:11434",
+        "VISION_MODEL": "qwen3-vl:8b"
+      }
+    }
+  }
+}
